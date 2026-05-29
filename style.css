@@ -1,0 +1,56 @@
+.box1,.box2,.box3,.box4{
+    width: 650px;
+    height: 140px;
+    border: none;
+    margin-left: 50px;
+    margin-top: 35px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 21px gray;
+}
+
+h2{
+    padding-top: 30px;
+    padding-left: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+p{
+    padding-bottom: 10px;
+    padding-left: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+p{
+    color: gray;
+}
+
+.box2{
+    background: linear-gradient(to right, green, lightgreen);
+    filter: contrast(150%) brightness(100%);
+}
+
+.box3{
+    background: radial-gradient(circle, blue, red);
+    filter: contrast(120%) brightness(150%);
+}
+
+.box4{
+    background: conic-gradient(red, blue, green);
+    filter: contrast(130%) brightness(150%);
+}
+
+.content{
+    border: none;
+    width: 50%;
+    margin-left: 25%;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px gray;
+    padding: 10px;
+
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(aquamarine,rgb(91, 91, 214));
+}
